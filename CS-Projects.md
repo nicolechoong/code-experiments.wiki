@@ -1,9 +1,16 @@
 # Welcome to my projects' wiki!
 
 ## [Lazada Scraper](https://github.com/nicolechoong/code-experiments/tree/master/lazada-scraper)
+Using Python's BeautifulSoup and Selenium libraries, I managed to create a web scraper which extracts product data from a famous e-commerce website, Lazada. As it is, the code is able to extract product names, prices, discount rates, ratings and more from the main search page and will output its findings in an Excel spreadsheet. Unfortunately, because of high-level captchas, this scraper is not very useful in practice as it gets stopped after a scanning a page or two - despite the random timers that have been included as a preventative measure.
+
+Aside from Lazada, I have created scrapers for many scientific journal platforms during my work experience. With practice and by familiarising myself with the process, I now have more confidence in applying these skills to any website. I believe that bypassing word and image-based captcha codes are relatively simple and can be achieved using Regional Convolutional Neural Networks (RCNN) but the newer reCAPTCHA codes which track mouth movements are what I would like to work towards cracking.
 
 ## [Text-Based UNO](https://github.com/nicolechoong/code-experiments/tree/master/text-based-UNO)
+This is a project which spanned over a few months. While only the most recent version exists in this repository, older, less sophisticated solutions are dotted around my GitHub. In its original form, the cards were represented as strings and string splicing was used to decipher them but the program has now evolved to use object-oriented programming through the creation of a new "Card" class.
+
+Currently, the opponent's plays follow a simple algorithm: Play the first possible card that matches the top card, if the option to chain multiple cards (with the same number value) is presented, do it. Only when no standard playable cards are presented will the computer resort to a wildcard or Draw 4 card and finally in the case when those are not available, it will draw. Originally, I had intended to create an artificially intelligent opponent for the human player to compete against but following this algorithm, it already had a surprisingly good chance of winning. This is partially due to the nature of how the cards are randomly dealt but at the same time, I believe that a significant part of its success can be attributed to how it is essentially recreating the logical process a human player would undergo when deciding their next move.
 
 ## [Recursive Fractals](https://github.com/nicolechoong/code-experiments/blob/master/recursive-fractions-fun.py)
+I learned that recursive loops should only be used in a worst-case scenario when a particular task cannot be efficiently facilitated using for or while loops. Unlike the majority of tasks, I found that drawing fractals is surprisingly suited towards this form of programming hence, I decided to experiment with it a little!
 
-### For more code, visit my [python challenges](https://github.com/nicolechoong/pythonchallenges) repository!
+### For more of my code, visit my [python challenges](https://github.com/nicolechoong/pythonchallenges) repository! Please be warned that this repo contains four years worth of challenges and some of those programs were written when I was in Year 10 and thus, may not be particularly efficient or sophisticated. Regardless, they were a lot of fun!
